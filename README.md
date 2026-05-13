@@ -30,6 +30,7 @@ JavaでFP-Growthを実装し、FP木と条件付きFP木をMarkdown形式で出�
     ├── cond_tree_バター_minsup3.md
     └── cond_tree_卵_minsup3.md
 ```
+*ex2c_minsup2とex2c_minsup3は出力結果のフォルダです。
 
 ## 主なファイル
 
