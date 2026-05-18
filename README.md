@@ -45,7 +45,7 @@ JavaでFP-Growthを実装し、FP木と条件付きFP木をMarkdown形式で出�
 リポジトリのルートディレクトリで以下を実行します。
 
 ```powershell
-javac ex2c\*.java
+javac -encoding UTF-8 ex2c\*.java
 java ex2c.MainEx2c
 ```
 
